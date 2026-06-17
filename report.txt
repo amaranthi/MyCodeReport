@@ -1,0 +1,5 @@
+=== LAPORAN MYCODEREPORT ===
+
+file1.py | Baris: 8 | Fungsi: 2
+file2.py | Baris: 12 | Fungsi: 3
+file3.py | Baris: 162 | Fungsi: 1
